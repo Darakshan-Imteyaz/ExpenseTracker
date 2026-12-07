@@ -1,0 +1,53 @@
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.summary-card {
+  background-color: #ffffff;
+  padding: 16px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  border-left: 5px solid #2f5bea;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.summary-card-count {
+  border-left-color: #2a9d8f;
+}
+
+.summary-card-highest {
+  border-left-color: #d62828;
+}
+
+.summary-label {
+  margin: 0;
+  font-size: 14px;
+  color: #666666;
+}
+
+.summary-value {
+  margin: 0;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.summary-note {
+  margin: 0;
+  font-size: 13px;
+  color: #888888;
+}
+
+@media (max-width: 700px) {
+  .summary {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .summary-value {
+    font-size: 22px;
+  }
+}

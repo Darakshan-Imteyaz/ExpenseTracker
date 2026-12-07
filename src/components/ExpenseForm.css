@@ -1,0 +1,90 @@
+.expense-form {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.expense-form-heading {
+  font-size: 20px;
+}
+
+.expense-form-fields {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.expense-form-label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.expense-form-label input,
+.expense-form-label select {
+  padding: 8px;
+  font-size: 15px;
+  font-weight: normal;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+}
+
+.expense-form-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.expense-form-button,
+.expense-form-cancel {
+  padding: 10px 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+}
+
+.expense-form-button {
+  color: #ffffff;
+  background-color: #2f5bea;
+}
+
+.expense-form-button:hover {
+  background-color: #2347c0;
+}
+
+.expense-form-cancel {
+  color: #333333;
+  background-color: #e0e0e0;
+}
+
+.expense-form-cancel:hover {
+  background-color: #cfcfcf;
+}
+
+.expense-form-error {
+  margin: 0;
+  color: #d62828;
+  font-weight: bold;
+}
+
+@media (max-width: 800px) {
+  .expense-form-fields {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .expense-form-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .expense-form-button,
+  .expense-form-cancel {
+    flex: 1;
+  }
+}
